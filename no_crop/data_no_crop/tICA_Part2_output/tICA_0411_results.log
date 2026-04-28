@@ -1,0 +1,436 @@
+ 
+------------------------------------------------------------------------------------
+GETTING DATA REDUCTION PARAMETERS----------------------
+------------------------------------------------------------------------------------
+ Reduction step 1 starts with 16 groups and gets reduced to 16 groups
+    -New Group #1: 1 groups will be concatenated to form the new group.
+     Each of the to be concatenated groups is made up of 1061 BOLD timepoints
+     The new group will have a total of 1061 stacked BOLD timepoints
+     This group will then be reduced to 20 principal components
+    -New Group #2: 1 groups will be concatenated to form the new group.
+     Each of the to be concatenated groups is made up of 1057 BOLD timepoints
+     The new group will have a total of 1057 stacked BOLD timepoints
+     This group will then be reduced to 20 principal components
+    -New Group #3: 1 groups will be concatenated to form the new group.
+     Each of the to be concatenated groups is made up of 1057 BOLD timepoints
+     The new group will have a total of 1057 stacked BOLD timepoints
+     This group will then be reduced to 20 principal components
+    -New Group #4: 1 groups will be concatenated to form the new group.
+     Each of the to be concatenated groups is made up of 1041 BOLD timepoints
+     The new group will have a total of 1041 stacked BOLD timepoints
+     This group will then be reduced to 20 principal components
+    -New Group #5: 1 groups will be concatenated to form the new group.
+     Each of the to be concatenated groups is made up of 1057 BOLD timepoints
+     The new group will have a total of 1057 stacked BOLD timepoints
+     This group will then be reduced to 20 principal components
+    -New Group #6: 1 groups will be concatenated to form the new group.
+     Each of the to be concatenated groups is made up of 1057 BOLD timepoints
+     The new group will have a total of 1057 stacked BOLD timepoints
+     This group will then be reduced to 20 principal components
+    -New Group #7: 1 groups will be concatenated to form the new group.
+     Each of the to be concatenated groups is made up of 1060 BOLD timepoints
+     The new group will have a total of 1060 stacked BOLD timepoints
+     This group will then be reduced to 20 principal components
+    -New Group #8: 1 groups will be concatenated to form the new group.
+     Each of the to be concatenated groups is made up of 1057 BOLD timepoints
+     The new group will have a total of 1057 stacked BOLD timepoints
+     This group will then be reduced to 20 principal components
+    -New Group #9: 1 groups will be concatenated to form the new group.
+     Each of the to be concatenated groups is made up of 1058 BOLD timepoints
+     The new group will have a total of 1058 stacked BOLD timepoints
+     This group will then be reduced to 20 principal components
+    -New Group #10: 1 groups will be concatenated to form the new group.
+     Each of the to be concatenated groups is made up of 1058 BOLD timepoints
+     The new group will have a total of 1058 stacked BOLD timepoints
+     This group will then be reduced to 20 principal components
+    -New Group #11: 1 groups will be concatenated to form the new group.
+     Each of the to be concatenated groups is made up of 1056 BOLD timepoints
+     The new group will have a total of 1056 stacked BOLD timepoints
+     This group will then be reduced to 20 principal components
+    -New Group #12: 1 groups will be concatenated to form the new group.
+     Each of the to be concatenated groups is made up of 1057 BOLD timepoints
+     The new group will have a total of 1057 stacked BOLD timepoints
+     This group will then be reduced to 20 principal components
+    -New Group #13: 1 groups will be concatenated to form the new group.
+     Each of the to be concatenated groups is made up of 1056 BOLD timepoints
+     The new group will have a total of 1056 stacked BOLD timepoints
+     This group will then be reduced to 20 principal components
+    -New Group #14: 1 groups will be concatenated to form the new group.
+     Each of the to be concatenated groups is made up of 1054 BOLD timepoints
+     The new group will have a total of 1054 stacked BOLD timepoints
+     This group will then be reduced to 20 principal components
+    -New Group #15: 1 groups will be concatenated to form the new group.
+     Each of the to be concatenated groups is made up of 1054 BOLD timepoints
+     The new group will have a total of 1054 stacked BOLD timepoints
+     This group will then be reduced to 20 principal components
+    -New Group #16: 1 groups will be concatenated to form the new group.
+     Each of the to be concatenated groups is made up of 1056 BOLD timepoints
+     The new group will have a total of 1056 stacked BOLD timepoints
+     This group will then be reduced to 20 principal components
+------------------------------------------------------------------------------------
+END GETTING DATA REDUCTION PARAMETERS----------------------
+------------------------------------------------------------------------------------
+ 
+Checking to make sure parameters are correct...
+  Checking mask 
+  Checking principal component parameters
+Done with parameter error check 
+ 
+------------------------------------------------------------------------------------
+STARTING DATA REDUCTION (PRINCIPAL COMPONENTS ANALYSIS)
+------------------------------------------------------------------------------------
+Group pca is done by stacking data across subjects ...
+Loading data-set 1 ...
+Removing mean per time point ...
+Loading data-set 2 ...
+Removing mean per time point ...
+Loading data-set 3 ...
+Removing mean per time point ...
+Loading data-set 4 ...
+Removing mean per time point ...
+Loading data-set 5 ...
+Removing mean per time point ...
+Loading data-set 6 ...
+Removing mean per time point ...
+Loading data-set 7 ...
+Removing mean per time point ...
+Loading data-set 8 ...
+Removing mean per time point ...
+Loading data-set 9 ...
+Removing mean per time point ...
+Loading data-set 10 ...
+Removing mean per time point ...
+Loading data-set 11 ...
+Removing mean per time point ...
+Loading data-set 12 ...
+Removing mean per time point ...
+Loading data-set 13 ...
+Removing mean per time point ...
+Loading data-set 14 ...
+Removing mean per time point ...
+Loading data-set 15 ...
+Removing mean per time point ...
+Loading data-set 16 ...
+Removing mean per time point ...
+Using Eigen Value Decomposition ...
+Covariance matrix size is 16896 ^2
+Calculating eigendecomposition
+Sorting eigenvalues
+Selecting Desired Eigenvalues
+
+
+------------------------------------------------------------------------------------
+ENDING DATA REDUCTION (PRINCIPAL COMPONENTS ANALYSIS)
+------------------------------------------------------------------------------------
+ 
+---------------------------------------------------------------------
+STARTING GROUP ICA STEP 
+---------------------------------------------------------------------
+Using temporal ica ...
+
+Number of times ICA will run is 1
+
+Run 1 / 1
+
+Using starting weight matrix named in argument list ...
+
+Input data size [20,16896] = 20 channels, 16896 frames.
+Finding 20 ICA components using logistic ICA.
+Initial learning rate will be 0.0050071, block size 116.
+Learning rate will be multiplied by 0.9 whenever angledelta >= 60 deg.
+Training will end when wchange < 1e-06 or after 512 steps.
+Online bias adjustment will be used.
+Removing mean of each channel ...
+Not removing mean of each channel!!!
+Final training data range: -0.0484263 to 0.0563495
+Computing the sphering matrix...
+Using starting weights named on commandline ...
+Sphering the data ...
+Beginning ICA training ...
+Lowering learning rate to 0.00450639 and starting again.
+Lowering learning rate to 0.00405575 and starting again.
+Lowering learning rate to 0.00365018 and starting again.
+Lowering learning rate to 0.00328516 and starting again.
+Lowering learning rate to 0.00295664 and starting again.
+Lowering learning rate to 0.00266098 and starting again.
+Lowering learning rate to 0.00239488 and starting again.
+Lowering learning rate to 0.00215539 and starting again.
+Lowering learning rate to 0.00193985 and starting again.
+Lowering learning rate to 0.00174587 and starting again.
+Lowering learning rate to 0.00157128 and starting again.
+Lowering learning rate to 0.00141415 and starting again.
+Lowering learning rate to 0.00127274 and starting again.
+Lowering learning rate to 0.00114546 and starting again.
+Lowering learning rate to 0.00103092 and starting again.
+Lowering learning rate to 0.000927826 and starting again.
+Lowering learning rate to 0.000835043 and starting again.
+Lowering learning rate to 0.000751539 and starting again.
+Lowering learning rate to 0.000676385 and starting again.
+Lowering learning rate to 0.000608746 and starting again.
+Lowering learning rate to 0.000547872 and starting again.
+step 1 - lrate 0.000548, wchange 349.995941
+step 2 - lrate 0.000548, wchange 0.919811
+step 3 - lrate 0.000548, wchange 0.805553, angledelta 87.1 deg
+step 4 - lrate 0.000493, wchange 0.551947, angledelta 115.6 deg
+step 5 - lrate 0.000444, wchange 0.563795, angledelta 106.9 deg
+step 6 - lrate 0.000399, wchange 0.289514, angledelta 112.6 deg
+step 7 - lrate 0.000359, wchange 0.417676, angledelta 105.8 deg
+step 8 - lrate 0.000324, wchange 0.263818, angledelta 128.9 deg
+step 9 - lrate 0.000291, wchange 0.192327, angledelta 105.9 deg
+step 10 - lrate 0.000262, wchange 0.312326, angledelta 122.5 deg
+step 11 - lrate 0.000236, wchange 0.217479, angledelta 121.2 deg
+step 12 - lrate 0.000212, wchange 0.155085, angledelta 117.7 deg
+step 13 - lrate 0.000191, wchange 0.108919, angledelta 112.2 deg
+step 14 - lrate 0.000172, wchange 0.187804, angledelta 116.7 deg
+step 15 - lrate 0.000155, wchange 0.182681, angledelta 138.8 deg
+step 16 - lrate 0.000139, wchange 0.060223, angledelta 95.4 deg
+step 17 - lrate 0.000125, wchange 0.094236, angledelta 127.4 deg
+step 18 - lrate 0.000113, wchange 0.118942, angledelta 124.5 deg
+step 19 - lrate 0.000102, wchange 0.072410, angledelta 121.2 deg
+step 20 - lrate 0.000091, wchange 0.025779, angledelta 119.2 deg
+step 21 - lrate 0.000082, wchange 0.034838, angledelta 99.4 deg
+step 22 - lrate 0.000074, wchange 0.029924, angledelta 119.9 deg
+step 23 - lrate 0.000067, wchange 0.022341, angledelta 110.4 deg
+step 24 - lrate 0.000060, wchange 0.018421, angledelta 119.0 deg
+step 25 - lrate 0.000054, wchange 0.014065, angledelta 119.0 deg
+step 26 - lrate 0.000049, wchange 0.012739, angledelta 115.9 deg
+step 27 - lrate 0.000044, wchange 0.008019, angledelta 126.3 deg
+step 28 - lrate 0.000039, wchange 0.007957, angledelta 112.4 deg
+step 29 - lrate 0.000035, wchange 0.005107, angledelta 129.4 deg
+step 30 - lrate 0.000032, wchange 0.005491, angledelta 102.6 deg
+step 31 - lrate 0.000029, wchange 0.002673, angledelta 118.4 deg
+step 32 - lrate 0.000026, wchange 0.003832, angledelta 124.3 deg
+step 33 - lrate 0.000023, wchange 0.001414, angledelta 122.8 deg
+step 34 - lrate 0.000021, wchange 0.001151, angledelta 83.4 deg
+step 35 - lrate 0.000019, wchange 0.001181, angledelta 101.1 deg
+step 36 - lrate 0.000017, wchange 0.000730, angledelta 101.0 deg
+step 37 - lrate 0.000015, wchange 0.000540, angledelta 121.1 deg
+step 38 - lrate 0.000014, wchange 0.000449, angledelta 120.9 deg
+step 39 - lrate 0.000012, wchange 0.000312, angledelta 98.1 deg
+step 40 - lrate 0.000011, wchange 0.000198, angledelta 98.0 deg
+step 41 - lrate 0.000010, wchange 0.000254, angledelta 123.9 deg
+step 42 - lrate 0.000009, wchange 0.000098, angledelta 114.8 deg
+step 43 - lrate 0.000008, wchange 0.000053, angledelta 111.9 deg
+step 44 - lrate 0.000007, wchange 0.000081, angledelta 101.1 deg
+step 45 - lrate 0.000007, wchange 0.000063, angledelta 100.7 deg
+step 46 - lrate 0.000006, wchange 0.000051, angledelta 101.8 deg
+step 47 - lrate 0.000005, wchange 0.000023, angledelta 109.1 deg
+step 48 - lrate 0.000005, wchange 0.000020, angledelta 116.7 deg
+step 49 - lrate 0.000004, wchange 0.000016, angledelta 100.0 deg
+step 50 - lrate 0.000004, wchange 0.000009, angledelta 79.2 deg
+step 51 - lrate 0.000003, wchange 0.000006, angledelta 108.0 deg
+step 52 - lrate 0.000003, wchange 0.000009, angledelta 75.5 deg
+step 53 - lrate 0.000003, wchange 0.000004, angledelta 115.5 deg
+step 54 - lrate 0.000003, wchange 0.000003, angledelta 105.6 deg
+step 55 - lrate 0.000002, wchange 0.000002, angledelta 107.8 deg
+step 56 - lrate 0.000002, wchange 0.000001, angledelta 88.1 deg
+step 57 - lrate 0.000002, wchange 0.000001, angledelta 109.5 deg
+Sorting components in descending order of mean projected variance ...
+Components not ordered by variance.
+
+Projecting ICA timecourses on to the data to get spatial maps ...
+Back reconstructing  set 1
+Removing mean per time point ...
+-done back reconstructing  set 1
+-saving back reconstructed ica data for set 1 -> tICA_0411_ica_br1.mat
+Back reconstructing  set 2
+Removing mean per time point ...
+-done back reconstructing  set 2
+-saving back reconstructed ica data for set 2 -> tICA_0411_ica_br2.mat
+Back reconstructing  set 3
+Removing mean per time point ...
+-done back reconstructing  set 3
+-saving back reconstructed ica data for set 3 -> tICA_0411_ica_br3.mat
+Back reconstructing  set 4
+Removing mean per time point ...
+-done back reconstructing  set 4
+-saving back reconstructed ica data for set 4 -> tICA_0411_ica_br4.mat
+Back reconstructing  set 5
+Removing mean per time point ...
+-done back reconstructing  set 5
+-saving back reconstructed ica data for set 5 -> tICA_0411_ica_br5.mat
+Back reconstructing  set 6
+Removing mean per time point ...
+-done back reconstructing  set 6
+-saving back reconstructed ica data for set 6 -> tICA_0411_ica_br6.mat
+Back reconstructing  set 7
+Removing mean per time point ...
+-done back reconstructing  set 7
+-saving back reconstructed ica data for set 7 -> tICA_0411_ica_br7.mat
+Back reconstructing  set 8
+Removing mean per time point ...
+-done back reconstructing  set 8
+-saving back reconstructed ica data for set 8 -> tICA_0411_ica_br8.mat
+Back reconstructing  set 9
+Removing mean per time point ...
+-done back reconstructing  set 9
+-saving back reconstructed ica data for set 9 -> tICA_0411_ica_br9.mat
+Back reconstructing  set 10
+Removing mean per time point ...
+-done back reconstructing  set 10
+-saving back reconstructed ica data for set 10 -> tICA_0411_ica_br10.mat
+Back reconstructing  set 11
+Removing mean per time point ...
+-done back reconstructing  set 11
+-saving back reconstructed ica data for set 11 -> tICA_0411_ica_br11.mat
+Back reconstructing  set 12
+Removing mean per time point ...
+-done back reconstructing  set 12
+-saving back reconstructed ica data for set 12 -> tICA_0411_ica_br12.mat
+Back reconstructing  set 13
+Removing mean per time point ...
+-done back reconstructing  set 13
+-saving back reconstructed ica data for set 13 -> tICA_0411_ica_br13.mat
+Back reconstructing  set 14
+Removing mean per time point ...
+-done back reconstructing  set 14
+-saving back reconstructed ica data for set 14 -> tICA_0411_ica_br14.mat
+Back reconstructing  set 15
+Removing mean per time point ...
+-done back reconstructing  set 15
+-saving back reconstructed ica data for set 15 -> tICA_0411_ica_br15.mat
+Back reconstructing  set 16
+Removing mean per time point ...
+-done back reconstructing  set 16
+-saving back reconstructed ica data for set 16 -> tICA_0411_ica_br16.mat
+Using skewness of the distribution to determine the sign of the components ...
+Changing sign of component 1
+Changing sign of component 3
+Changing sign of component 4
+Changing sign of component 8
+Changing sign of component 10
+Changing sign of component 12
+Changing sign of component 13
+Changing sign of component 15
+Changing sign of component 16
+Changing sign of component 17
+Changing sign of component 20
+-saving back reconstructed ica data for set 1 -> tICA_0411_ica_br1.mat
+-saving back reconstructed ica data for set 2 -> tICA_0411_ica_br2.mat
+-saving back reconstructed ica data for set 3 -> tICA_0411_ica_br3.mat
+-saving back reconstructed ica data for set 4 -> tICA_0411_ica_br4.mat
+-saving back reconstructed ica data for set 5 -> tICA_0411_ica_br5.mat
+-saving back reconstructed ica data for set 6 -> tICA_0411_ica_br6.mat
+-saving back reconstructed ica data for set 7 -> tICA_0411_ica_br7.mat
+-saving back reconstructed ica data for set 8 -> tICA_0411_ica_br8.mat
+-saving back reconstructed ica data for set 9 -> tICA_0411_ica_br9.mat
+-saving back reconstructed ica data for set 10 -> tICA_0411_ica_br10.mat
+-saving back reconstructed ica data for set 11 -> tICA_0411_ica_br11.mat
+-saving back reconstructed ica data for set 12 -> tICA_0411_ica_br12.mat
+-saving back reconstructed ica data for set 13 -> tICA_0411_ica_br13.mat
+-saving back reconstructed ica data for set 14 -> tICA_0411_ica_br14.mat
+-saving back reconstructed ica data for set 15 -> tICA_0411_ica_br15.mat
+-saving back reconstructed ica data for set 16 -> tICA_0411_ica_br16.mat
+---------------------------------------------------------------------
+DONE CALCULATING GROUP ICA
+---------------------------------------------------------------------
+ 
+---------------------------------------------------------------------
+STARTING TO SCALE COMPONENT SETS
+---------------------------------------------------------------------
+Computing offset using the mean component maps which will be subtracted to the subject component maps ...
+Done
+--Subject 1 Session 1's Component Set
+Converting components to z-scores
+...saving scaled ica data for subject 1 session 1 in nifti format and as matlab file
+--Subject 2 Session 1's Component Set
+Converting components to z-scores
+...saving scaled ica data for subject 2 session 1 in nifti format and as matlab file
+--Subject 3 Session 1's Component Set
+Converting components to z-scores
+...saving scaled ica data for subject 3 session 1 in nifti format and as matlab file
+--Subject 4 Session 1's Component Set
+Converting components to z-scores
+...saving scaled ica data for subject 4 session 1 in nifti format and as matlab file
+--Subject 5 Session 1's Component Set
+Converting components to z-scores
+...saving scaled ica data for subject 5 session 1 in nifti format and as matlab file
+--Subject 6 Session 1's Component Set
+Converting components to z-scores
+...saving scaled ica data for subject 6 session 1 in nifti format and as matlab file
+--Subject 7 Session 1's Component Set
+Converting components to z-scores
+...saving scaled ica data for subject 7 session 1 in nifti format and as matlab file
+--Subject 8 Session 1's Component Set
+Converting components to z-scores
+...saving scaled ica data for subject 8 session 1 in nifti format and as matlab file
+--Subject 9 Session 1's Component Set
+Converting components to z-scores
+...saving scaled ica data for subject 9 session 1 in nifti format and as matlab file
+--Subject 10 Session 1's Component Set
+Converting components to z-scores
+...saving scaled ica data for subject 10 session 1 in nifti format and as matlab file
+--Subject 11 Session 1's Component Set
+Converting components to z-scores
+...saving scaled ica data for subject 11 session 1 in nifti format and as matlab file
+--Subject 12 Session 1's Component Set
+Converting components to z-scores
+...saving scaled ica data for subject 12 session 1 in nifti format and as matlab file
+--Subject 13 Session 1's Component Set
+Converting components to z-scores
+...saving scaled ica data for subject 13 session 1 in nifti format and as matlab file
+--Subject 14 Session 1's Component Set
+Converting components to z-scores
+...saving scaled ica data for subject 14 session 1 in nifti format and as matlab file
+--Subject 15 Session 1's Component Set
+Converting components to z-scores
+...saving scaled ica data for subject 15 session 1 in nifti format and as matlab file
+--Subject 16 Session 1's Component Set
+Converting components to z-scores
+...saving scaled ica data for subject 16 session 1 in nifti format and as matlab file
+---------------------------------------------------------------------
+DONE SCALING COMPONENTS
+---------------------------------------------------------------------
+ 
+ 
+---------------------------------------------------------------------
+STARTING GROUP STATS STEP
+---------------------------------------------------------------------
+--calculating mean ica component and timecourse
+done calculating mean for session 1
+done calculating mean for different sessions
+--calculating variance and standard deviation of components
+done calculating variance and standard deviation
+--calculating tmaps
+done calculating tmaps
+...saving group stats data...
+Comparing mean image with the aggregate ...
+Value shows how much the mean component is close w.r.t aggregate component
+The comparison value is found to be 0.98911
+Head motion covariates are not provided...
+
+Computing spectra and FNC correlations of all subjects and sessions components ...
+Timecourses will be despiked when computing FNC correlations...
+Timecourses will be filtered when computing FNC correlations using HF cutoff of 0.15 Hz ...
+Just detrended time series with value 3 ...
+Just detrended time series with value 3 ...
+Just detrended time series with value 3 ...
+Just detrended time series with value 3 ...
+Just detrended time series with value 3 ...
+Just detrended time series with value 3 ...
+Just detrended time series with value 3 ...
+Just detrended time series with value 3 ...
+Just detrended time series with value 3 ...
+Just detrended time series with value 3 ...
+Just detrended time series with value 3 ...
+Just detrended time series with value 3 ...
+Just detrended time series with value 3 ...
+Just detrended time series with value 3 ...
+Just detrended time series with value 3 ...
+Just detrended time series with value 3 ...
+
+Done
+
+File D:\fMRI_data\tICA_Part2_output\tICA_0411_postprocess_results.mat contains aggregate spectra, fnc correlations.
+Individual post-process results are stored in directory tICA_0411_postprocess_results
+Done
+
+---------------------------------------------------------------------
+ENDING GROUP STATS STEP
+---------------------------------------------------------------------
+ 
+Time taken to run the analysis is 193.4347 seconds
+
+All the analysis information is stored in the file D:\fMRI_data\tICA_Part2_output\tICA_0411_results.log
+Finished with Analysis
+

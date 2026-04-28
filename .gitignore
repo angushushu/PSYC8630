@@ -1,0 +1,20 @@
+# data
+*.nii
+*.nii.gz
+*.mat
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.csv
+*.tsv
+
+# cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# env
+.env
+.DS_Store

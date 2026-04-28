@@ -1,0 +1,16 @@
+D:\fMRI_data\GIFT_analysis\Part1\sub-01
+D:\fMRI_data\GIFT_analysis\Part1\sub-02
+D:\fMRI_data\GIFT_analysis\Part1\sub-03
+D:\fMRI_data\GIFT_analysis\Part1\sub-04
+D:\fMRI_data\GIFT_analysis\Part1\sub-05
+D:\fMRI_data\GIFT_analysis\Part1\sub-06
+D:\fMRI_data\GIFT_analysis\Part1\sub-07
+D:\fMRI_data\GIFT_analysis\Part1\sub-08
+D:\fMRI_data\GIFT_analysis\Part1\sub-09
+D:\fMRI_data\GIFT_analysis\Part1\sub-10
+D:\fMRI_data\GIFT_analysis\Part1\sub-11
+D:\fMRI_data\GIFT_analysis\Part1\sub-12
+D:\fMRI_data\GIFT_analysis\Part1\sub-13
+D:\fMRI_data\GIFT_analysis\Part1\sub-14
+D:\fMRI_data\GIFT_analysis\Part1\sub-15
+D:\fMRI_data\GIFT_analysis\Part1\sub-16
